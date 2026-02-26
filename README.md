@@ -2,6 +2,8 @@
 
 [![Build Status](https://github.com/pjfarrell/lab-github-actions/actions/workflows/workflow.yml/badge.svg)](https://github.com/pjfarrell/lab-github-actions/actions)
 
+[![codecov](https://codecov.io/github/pjfarrell/lab-github-actions/graph/badge.svg?token=UJT6869VS5)](https://codecov.io/github/pjfarrell/lab-github-actions)
+
 This is for NYU DevOps lab on using GitHub Actions with Redis for Continuous Integration
 
 ## Introduction
